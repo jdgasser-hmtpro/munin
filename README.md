@@ -1,5 +1,5 @@
 # Dockerized munin
-22 10 2026 mise à jour en leap latest (y a pas php lol)
+11 12 2026 mise a jour apache 
 ## Features
  * OpenSUSE Leap
  * CGI graphs/html
